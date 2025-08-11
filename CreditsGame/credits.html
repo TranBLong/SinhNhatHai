@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credits</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        .credit-container {
+            position: relative;
+            width: 100%;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .credits {
+            position: absolute;
+            bottom: -100%;
+            width: 100%;
+            text-align: center;
+            animation: scrollCredits 40s linear forwards; /* Tốc độ cuộn */
+            animation-fill-mode: forwards;
+        }
+
+        /* Cuộn lên rồi dừng khi hình ảnh đến giữa */
+        @keyframes scrollCredits {
+            0% {
+                bottom: -400%;
+            }
+
+            80% {
+                bottom: 25%;
+            }
+
+            100% {
+                bottom: 25%;
+            }
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin: 20px 0;
+        }
+
+        h2 {
+            font-size: 1.8em;
+            margin: 15px 0;
+        }
+
+        p {
+            font-size: 1.2em;
+            margin: 5px 0;
+        }
+
+        .ending-image {
+            width: 200px;
+            margin: 30px auto 0 auto;
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="credit-container">
+        <div class="credits">
+            <h1>🎮 CREDITS 🎮</h1>
+
+            <h2>Game Director</h2>
+            <p>Trần Bảo Long</p>
+
+            <h2>Producer</h2>
+            <p>Trần Bảo Long</p>
+
+            <h2>Lead Designer</h2>
+            <p>Trần Bảo Long</p>
+
+            <h2>Lead Programmer</h2>
+            <p>Trần Bảo Long</p>
+
+            <h2>Lead Artist</h2>
+            <p>Trần Bảo Long</p>
+
+            <h2>Lead Animator</h2>
+            <p>Trần Bảo Long</p>
+
+            <h2>Lead Sound Designer</h2>
+            <p>Trần Bảo Long</p>
+
+            <h2>Design & Development</h2>
+            <p>Game Designer: Trần Bảo Long</p>
+            <p>Level Designer: Trần Bảo Long</p>
+            <p>Programmer: ChatGPT</p>
+            <p>UI/UX Designer: Trần Bảo Long</p>
+
+            <h2>Story & Narrative</h2>
+            <p>Story Writer: Trần Bảo Long</p>
+            <p>Script Writer: Trần Bảo Long</p>
+            <p>Dialogue Editor: ChatGPT</p>
+            <p>Storyboard Artist: Trần Bảo Long</p>
+
+            <h2>Art & Animation</h2>
+            <p>Concept Artist: Trần Bảo Long</p>
+            <p>2D Artist: mage.space, bing.com</p>
+            <p>Character Artist: mage.space, bing.com</p>
+            <p>Animator: ChatGPT</p>
+
+            <h2>Sound & Music</h2>
+            <p>Music Composer: pixabay.com</p>
+            <p>Sound Effects: pixabay.com</p>
+
+            <h2>Voice Actors</h2>
+            <p>Người kể chuyện: Trần Bảo Long</p>
+            <p>Mạo hiểm giả: Lê Cao Thái Sơn</p>
+            <p>Dơi đá: Trần Bảo Long</p>
+            <p>Công chúa: Trần Bảo Long</p>
+
+            <h2>Quality Assurance (QA)</h2>
+            <p>Game Tester: Trần Bảo Long</p>
+            <p>QA Lead: Trần Bảo Long</p>
+
+            <h2>Marketing & Publishing</h2>
+            <p>Marketing: Trần Bảo Long</p>
+
+            <h2>Special Thanks</h2>
+            <p>Cảm ơn bạn đã chơi trò chơi này!</p>
+
+            <div style="height: 700px;"></div>
+            <!-- Hình ảnh kết thúc -->
+            <img src="../Image/Rickrolling_QR_code.png" alt="Hình ảnh kết thúc" class="ending-image">
+            <h2>Quyét mã để ủng hộ tác giả<br> ra tiếp phần 2</h2>
+            <audio id="backgroundMusic" autoplay loop>
+                <source src="../../Music/good-night-261834.mp3" type="audio/mpeg">
+                Trình duyệt của bạn không hỗ trợ âm thanh.
+            </audio>
+        </div>
+    </div>
+<script>
+    window.onload = function () {
+      setTimeout(() => {
+        // Chạy nhạc (phòng trường hợp bị chặn)
+        music.play().catch(function (error) {
+          console.log('Trình duyệt chặn phát nhạc tự động.');
+        });
+      }, 1000); // Delay bao lâu trước khi mờ (ở đây là 1 giây)
+    }</script>
+</body>
+
+</html>
